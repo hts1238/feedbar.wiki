@@ -10,5 +10,5 @@
 * styles/**main_style.css** - стили для ../**main.html**
 * **leavefeedbar.html** - форма отзыва (вставляется в iframe в main.html)
 ### back-end
-* **feedbars.php**
+* **feedbars.php** - php файл, 
 * **newfb.php**
